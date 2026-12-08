@@ -1,4 +1,4 @@
-## REPOSITORIO DAS PRATICAS DA TEORIA DAS AULAS DO PROFESSOR GUANABARA(modulo 1 ate o 5)
- -- pelo o que voce leu, nao tenho muito o que falar :)
-
-
+## Repositorio da Pratica dos Desafios do Modulo 1-5
+<h2> Creditos ao @gustavoguanabara (melhor professor de web mundial)
+<hr>
+<p> alem da pages, acesse por aqui!
